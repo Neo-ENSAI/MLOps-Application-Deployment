@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: dvf
-        image: neo/application:v0.0.3
+        image: neoensai/application:v0.0.3
         ports:
         - containerPort: 8000
         env:
